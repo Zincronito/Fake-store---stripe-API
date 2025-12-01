@@ -1,0 +1,13 @@
+back/node_modules
+front/node_modules
+back/node_modules/*
+front/node_modules/*
+.env
+front/.env
+back/.env
+front/package-lock.json
+back/package-lock.json
+front/public/pago.html
+front/public/prueba.html
+front/localhost.pem
+front/localhost-key.pem
